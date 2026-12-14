@@ -261,6 +261,7 @@
                 <exclude name="**/mime/test/*.java" />
                 <exclude name="**/pkix/**/RevocationTest.java" />
                 <exclude name="**/pkix/**/TestUtil.java" />
+                <exclude name="**/pkix/test/PKIXCertPathReviewerCrlDistPointTest.java"/>
                 <exclude name="**/JournalingSecureRandomEncryptTest.java" />
                 <exclude name="**/PKIXRevocationTest.java" />
                 <exclude name="**/cms/test/AnnotatedKeyTest.java"/>
